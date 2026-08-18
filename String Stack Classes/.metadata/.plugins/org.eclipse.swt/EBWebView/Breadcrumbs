@@ -1,0 +1,99 @@
+1:23:14 Tab8 FinishNav64
+1:23:14 Tab8 PageLoad
+1:23:25 Tab8 StartNav65 #typed
+1:23:25 Tab8 FinishNav65
+1:23:25 Tab8 PageLoad
+1:23:26 Tab8 StartNav66 #typed
+1:23:26 Tab8 FinishNav66
+1:23:26 Tab8 PageLoad
+1:23:35 Tab8 StartNav67 #typed
+1:23:35 Tab8 FinishNav67
+1:23:35 Tab8 PageLoad
+1:23:41 Tab8 StartNav68 #typed
+1:23:41 Tab8 FinishNav68
+1:23:41 Tab8 PageLoad
+1:23:42 Tab8 StartNav69 #typed
+1:23:42 Tab8 FinishNav69
+1:23:42 Tab8 PageLoad
+1:23:47 Tab8 StartNav70 #typed
+1:23:47 Tab8 FinishNav70
+1:23:47 Tab8 PageLoad
+1:23:50 Tab8 StartNav71 #typed
+1:23:50 Tab8 FinishNav71
+1:23:50 Tab8 PageLoad
+1:23:51 Tab8 StartNav72 #typed
+1:23:51 Tab8 FinishNav72
+1:23:51 Tab8 PageLoad
+1:23:52 Tab8 StartNav73 #typed
+1:23:52 Tab8 FinishNav73
+1:23:52 Tab8 PageLoad
+1:23:59 Tab8 StartNav74 #typed
+1:23:59 Tab8 FinishNav74
+1:23:59 Tab8 PageLoad
+1:24:01 Tab8 StartNav75 #typed
+1:24:01 Tab8 FinishNav75
+1:24:01 Tab8 PageLoad
+1:24:04 Tab8 StartNav76 #typed
+1:24:05 Tab8 FinishNav76
+1:24:05 Tab8 PageLoad
+1:24:08 Tab8 StartNav77 #typed
+1:24:08 Tab8 FinishNav77
+1:24:08 Tab8 PageLoad
+1:24:10 Tab8 StartNav78 #typed
+1:24:10 Tab8 FinishNav78
+1:24:10 Tab8 PageLoad
+1:24:15 Tab8 StartNav79 #typed
+1:24:15 Tab8 FinishNav79
+1:24:15 Tab8 PageLoad
+1:24:48 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:24:48 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+1:24:48 Microsoft.Shutdown.OnWindowClosing
+1:24:48 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:24:48 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:24:48 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:24:48 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:24:48 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:24:48 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:24:48 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:24:48 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:24:48 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:24:48 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:24:48 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:24:48 Tab1 RenderProcessGone
+1:24:48 Microsoft.UnloadController.ClearUnloadState
+1:24:48 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:24:48 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:24:48 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:24:48 Browser1 Close Tab1 at 0
+1:24:48 Microsoft.UnloadController.ClearUnloadState
+1:24:48 Tab1 WebContentsDestroyed
+1:24:48 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:24:48 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:24:48 Microsoft.Shutdown.OnWindowClosing
+1:24:48 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:24:48 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:24:48 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+1:24:48 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+1:24:48 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:24:48 Widget Closed: BrowserWidget
+1:24:48 Microsoft.UnloadController.TabStripEmpty
+1:24:48 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:24:48 Microsoft.Shutdown.OnWindowClosing
+1:24:48 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:24:48 Microsoft.Browser_Removed
+1:24:51 Tab8 StartNav80 #typed
+1:24:51 Tab8 FinishNav80
+1:24:51 Tab8 PageLoad
+1:25:01 Tab8 StartNav81 #typed
+1:25:01 Tab8 FinishNav81
+1:25:01 Tab8 PageLoad
+1:25:02 Tab8 StartNav82 #typed
+1:25:02 Tab8 FinishNav82
+1:25:02 Tab8 PageLoad
+1:25:07 Tab8 StartNav83 #typed
+1:25:07 Tab8 FinishNav83
+1:25:07 Tab8 PageLoad
+1:30:40 Tab8 StartNav84 #typed
+1:30:40 Tab8 FinishNav84
+1:30:40 Tab8 PageLoad
+1:31:01 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;objectoreatation.fan&apos; to &apos;Fan&apos;&#x0D;&#x0A;- Original project: &apos;objectoreatation&apos;&#x0D;&#x0A;- Original element: &apos;objectoreatation.fan&apos;&#x0D;&#x0A;- Renamed element: &apos;objectoreatation.Fan&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;fan&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;objectoreatation{fan.java[fan" matchStrategy="1" name="Fan" qualified="false" references="true" similarDeclarations="false" stamp="1785913415476" textual="false" version="1.0"/>
+</session>

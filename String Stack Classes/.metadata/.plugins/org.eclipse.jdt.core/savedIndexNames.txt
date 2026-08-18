@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+D:\String Stack Classes\.metadata\.plugins\org.eclipse.jdt.core
+88037210.index
+1865797976.index
+2072844339.index
+2203347077.index

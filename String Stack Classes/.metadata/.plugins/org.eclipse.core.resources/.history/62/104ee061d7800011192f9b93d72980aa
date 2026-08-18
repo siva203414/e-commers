@@ -1,0 +1,17 @@
+
+public class Demo {
+
+	public static void main(String[] args) {
+		var a = 20;
+		var b = 30;
+		var c = "10";
+		var d = a + b;
+		System.out.println("a = " + a);
+		System.out.println("b = " + b);		
+		System.out.println(a+c);
+		System.out.println(5+3+"a");
+		System.out.println("a"+5+3);	
+		System.out.println(d);		
+	}
+
+}

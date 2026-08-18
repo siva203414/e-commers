@@ -1,0 +1,14 @@
+package datatypes;
+
+public class DivisionDemo {
+	public int Division By two(int num) {
+		return num >> 1;
+	}
+	public static void main(String[] args) {
+		DivisionDemo Demo =new DivisionDemo ();
+		int num =10;
+		System.out.println("result:" + Demo.DivistionByTwo(num));
+
+	}
+
+}
